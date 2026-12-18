@@ -7,20 +7,18 @@ A responsive, single-page portfolio website for Mosken Creations, a Nigeria-focu
 - Responsive desktop, tablet and mobile layouts.
 - Services, concept work, process, about and contact sections.
 - Accessible navigation and a mobile menu.
-- Enquiry form that prepares an email draft once a business contact email is configured.
+- Enquiry form that prepares an email draft addressed to the studio's confirmed email.
+- Direct email and WhatsApp contact links.
 - No build step or framework dependency.
 
 ## Run locally
 Open `index.html` in a browser, or serve the repository with any static web server.
 
-## Configure the enquiry form
-Before publishing, open `index.html` and set the business email near the end of the file, before the form submit handler:
+## Contact details
+- Email: wavyminer4@gmail.com
+- WhatsApp: https://wa.me/2349063755077
 
-```js
-window.MOSKEN_CONTACT_EMAIL = "your-confirmed-business-email@example.com";
-```
-
-Replace the example with an email address you control. Without this setting, the form displays a reminder and does not transmit submissions. The form currently uses the visitor's email application; it is not a hosted form backend.
+The enquiry form opens the visitor's email application with the enquiry addressed to the studio. It does not send messages in the background and is not a hosted form backend. Visitors can also use the direct WhatsApp link.
 
 ## Publish with GitHub Pages
 1. Open the repository Settings.
@@ -30,7 +28,7 @@ Replace the example with an email address you control. Without this setting, the
 5. Wait for GitHub Pages to publish the site. The Pages URL will appear in Settings → Pages.
 
 ## Before launch
-- Add a confirmed business email.
+- Confirm the email and WhatsApp links remain correct.
 - Replace concept projects with real work as it becomes available; keep concept work clearly labelled.
 - Add confirmed business contact/social links.
 - Review service scope, prices and terms before sharing quotations.
