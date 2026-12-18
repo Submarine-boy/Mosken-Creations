@@ -1,7 +1,9 @@
-# NORTHSTAR ADVISORY — Corporate services
+# NORTHSTAR — Corporate services website concept
 
-Responsive standalone website template created by Mosken Creations.
+Responsive corporate and professional-services website starter by Mosken Creations.
 
-Preview by opening index.html in a browser; no build tools are required.
+## Preview
+Open `index.html` in a browser or deploy this branch as a static site on Vercel. No build step is required.
 
-Before publishing, replace demo copy, images, prices, addresses and contact details. Connect booking, payment, signup and contact flows to real services. The sample add-to-bag interaction is a visual demo only and does not process payments or store orders.
+## Before client launch
+Replace sample company details, service descriptions, credentials, case studies, contact information and legal footer links with verified information. Connect the enquiry CTA to a real business email or CRM workflow. Do not present sample claims as client results.
