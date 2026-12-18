@@ -1,7 +1,9 @@
-# ALEX MORGAN — Personal portfolio
+# ALEX MORGAN — Personal portfolio concept
 
-Responsive standalone website template created by Mosken Creations.
+Responsive portfolio website starter by Mosken Creations.
 
-Preview by opening index.html in a browser; no build tools are required.
+## Preview
+Open `index.html` in a browser or deploy this branch as a static site on Vercel. No build step is required.
 
-Before publishing, replace demo copy, images, prices, addresses and contact details. Connect booking, payment, signup and contact flows to real services. The sample add-to-bag interaction is a visual demo only and does not process payments or store orders.
+## Before client launch
+Replace the sample name, biography, project concepts, role descriptions, outcomes, links and contact details. Clearly distinguish concept work from commissioned client work. Add only work you have permission to display.
