@@ -1,7 +1,9 @@
-# LAUNCHPAD — Product landing page
+# LAUNCHPAD — Product landing page concept
 
-Responsive standalone website template created by Mosken Creations.
+Responsive product landing-page starter by Mosken Creations.
 
-Preview by opening index.html in a browser; no build tools are required.
+## Preview
+Open `index.html` in a browser or deploy this branch as a static site on Vercel. No build step is required.
 
-Before publishing, replace demo copy, images, prices, addresses and contact details. Connect booking, payment, signup and contact flows to real services. The sample add-to-bag interaction is a visual demo only and does not process payments or store orders.
+## Before client launch
+Replace the sample product name, value proposition, benefits, proof points and CTA destination. Connect the signup or purchase flow to a real service, add privacy information and configure analytics only with appropriate consent. This is a front-end marketing demo, not a functioning SaaS product.
