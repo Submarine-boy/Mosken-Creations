@@ -1,7 +1,9 @@
-# SAFFRON TABLE — Restaurant
+# SAFFRON TABLE — Restaurant website concept
 
-Responsive standalone website template created by Mosken Creations.
+Responsive restaurant website starter by Mosken Creations.
 
-Preview by opening index.html in a browser; no build tools are required.
+## Preview
+Open `index.html` in a browser or deploy this branch as a static site on Vercel. No build step is required.
 
-Before publishing, replace demo copy, images, prices, addresses and contact details. Connect booking, payment, signup and contact flows to real services. The sample add-to-bag interaction is a visual demo only and does not process payments or store orders.
+## Before client launch
+Replace the sample restaurant identity, menu, prices, imagery, address, opening hours and reservation details. Connect the reservation CTA to a real booking service or verified contact channel. Check allergen and dietary information with the restaurant. The current page is a front-end demo, not a booking system.
