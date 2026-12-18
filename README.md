@@ -1,7 +1,9 @@
-# FORM & FIELD — E-commerce storefront
+# FORM & FIELD — E-commerce storefront concept
 
-Responsive standalone website template created by Mosken Creations.
+Responsive storefront starter by Mosken Creations.
 
-Preview by opening index.html in a browser; no build tools are required.
+## Preview
+Open `index.html` in a browser or deploy this branch as a static site on Vercel. No build step is required.
 
-Before publishing, replace demo copy, images, prices, addresses and contact details. Connect booking, payment, signup and contact flows to real services. The sample add-to-bag interaction is a visual demo only and does not process payments or store orders.
+## Before client launch
+Replace the demo catalogue, product copy, prices and imagery. Add stock management, shipping and returns information, privacy terms, a secure backend cart and a trusted payment provider. The current bag interaction is visual only and does not create orders or process payments.
