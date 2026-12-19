@@ -17,13 +17,24 @@
     @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:70px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#101019;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);z-index:5}.navlinks.open{display:flex}.nav>.btn{display:none}.menu{display:block}.hero{padding:48px 0 55px}h1{font-size:clamp(2.9rem,13vw,4.4rem)}.hero-copy>p{font-size:1rem}.visual{min-height:310px}.orb{width:270px;height:270px}.dashboard{transform:rotate(-2deg);padding:13px}.tag-one{right:0;top:10px}.tag-two{left:0;bottom:10px}.section{padding:65px 0}.services{grid-template-columns:1fr}.work-grid{grid-template-columns:1fr}.project-art{min-height:210px}.process{grid-template-columns:1fr 1fr}.contact{padding:48px 0 60px}.contact-form{grid-template-columns:1fr}.contact-form textarea,.form-note{grid-column:auto}.footer-inner{flex-direction:column}.mobile-cta{display:inline-flex}}
 
 
-    .showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
-    .project-preview-link{display:block;overflow:hidden}
-    .project-preview-link .project-art{transition:transform .25s ease}
-    .project-preview-link:hover .project-art{transform:scale(1.025)}
-    .project-visit{display:inline-flex;align-items:center;gap:8px;margin-top:17px;color:#c8b7ff;font-size:.84rem;font-weight:700}
+    .showcase-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px;align-items:stretch}
+    .showcase-grid .project{grid-column:span 2;min-width:0;display:flex;flex-direction:column;transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+    .showcase-grid .project:nth-child(4){grid-column:2 / span 2}
+    .showcase-grid .project:nth-child(5){grid-column:4 / span 2}
+    .showcase-grid .project:hover{transform:translateY(-6px);border-color:#9b7cff88;box-shadow:0 18px 48px #0006}
+    .project-preview-link{display:block;overflow:hidden;background:#151522}
+    .project-preview-link .project-art{position:relative;display:block;min-height:0;aspect-ratio:16/10;padding:0;overflow:hidden;background:#151522}
+    .project-preview-link .project-art:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(180deg,transparent,#09090f88);pointer-events:none}
+    .project-preview-link img{display:block;width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;transition:transform .45s ease,filter .3s ease}
+    .project-preview-link:hover img{transform:scale(1.045);filter:brightness(1.06)}
+    .preview-caption{position:absolute;z-index:1;left:15px;bottom:13px;padding:6px 10px;border:1px solid #ffffff35;border-radius:30px;background:#09090fcc;color:#f4f0ff;font-size:.68rem;font-weight:700;letter-spacing:.04em;backdrop-filter:blur(10px)}
+    .project-info{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:22px}
+    .project-info p{line-height:1.7}
+    .project-info .tag-list{margin-top:15px}
+    .project-visit{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:19px;color:#c8b7ff;font-size:.84rem;font-weight:700}
     .project-visit:hover{color:#fff}
-    @media(max-width:620px){.showcase-grid{grid-template-columns:1fr}}
+    @media(max-width:900px){.showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.showcase-grid .project,.showcase-grid .project:nth-child(4),.showcase-grid .project:nth-child(5){grid-column:auto}.showcase-grid .project:nth-child(5){grid-column:1/-1;width:calc(50% - 8px);justify-self:center}}
+    @media(max-width:620px){.showcase-grid{grid-template-columns:1fr;gap:17px}.showcase-grid .project:nth-child(5){grid-column:auto;width:100%}.project-info{padding:19px}.project-preview-link .project-art,.project-preview-link img{aspect-ratio:16/10}}
     .contact-direct{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0 8px;color:#d4d0e2}
     .contact-direct a{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border-radius:9px;font-weight:700;font-size:.88rem;border:1px solid #a58bff80;background:linear-gradient(135deg,#7958df33,#7958df18);color:#e6dcff;transition:background .2s,border-color .2s,transform .2s}
     .contact-direct a:hover{background:linear-gradient(135deg,#8b69f0,#6545ce);border-color:#bba8ff;color:#fff;transform:translateY(-2px)}
@@ -62,11 +73,66 @@
     </div></section>
     <section class="section" id="work" style="background:#0c0c14;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap"><div class="section-head"><span class="eyebrow">Selected work</span><h2>Ideas made <span class="gradient">tangible.</span></h2><p>A preview of the kinds of digital experiences we can create. These are concept demonstrations, not client commissions.</p></div>
       <div class="work-grid showcase-grid">
-        <article class="project"><a class="project-preview-link" href="https://mosken-template-restaurant-dubfrnnyp-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open SAFFRON TABLE restaurant website demo"><div class="project-art"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-label">SAFFRON TABLE / DINING</div><div class="mock-head">A table worth gathering around.</div><p style="font-size:.65rem;max-width:210px;margin:0">An editorial restaurant experience with menu and reservation enquiry.</p><div class="mock-lines"><i></i><i></i><i></i></div></div></div></div></a><div class="project-info"><small>01 · Restaurant website</small><h3>SAFFRON TABLE</h3><p>An elegant restaurant website with menu discovery, venue information and reservation enquiries.</p><div class="tag-list"><span>Hospitality</span><span>Menu</span><span>Reservations</span></div><a class="project-visit" href="https://mosken-template-restaurant-dubfrnnyp-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">View live demo <span aria-hidden="true">↗</span></a></div></article>
-        <article class="project"><a class="project-preview-link" href="https://mosken-template-ecommerce-ibfcrv89o-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open FORM AND FIELD ecommerce website demo"><div class="project-art alt"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-label" style="color:#8ce6f4">FORM & FIELD / SHOP</div><div class="mock-head">Objects for everyday living.</div><p style="font-size:.65rem;max-width:210px;margin:0">A refined storefront with product discovery and cart interactions.</p><div class="mock-lines"><i style="background:#7bd8e7"></i><i></i><i></i></div></div></div></div></a><div class="project-info"><small>02 · E-commerce</small><h3>FORM & FIELD</h3><p>A premium online storefront concept with product filters, search, quick view and a demo cart.</p><div class="tag-list"><span>Online store</span><span>Product filters</span><span>Cart UI</span></div><a class="project-visit" href="https://mosken-template-ecommerce-ibfcrv89o-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">View live demo <span aria-hidden="true">↗</span></a></div></article>
-        <article class="project"><a class="project-preview-link" href="https://mosken-template-corporate-fsibf680m-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open NORTHSTAR corporate website demo"><div class="project-art"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-label">NORTHSTAR / ADVISORY</div><div class="mock-head">Make your next move count.</div><p style="font-size:.65rem;max-width:210px;margin:0">A confident digital home for a professional services firm.</p><div class="mock-lines"><i></i><i></i><i></i></div></div></div></div></a><div class="project-info"><small>03 · Corporate website</small><h3>NORTHSTAR</h3><p>A B2B advisory website concept with services, case studies, process and enquiry pathways.</p><div class="tag-list"><span>B2B</span><span>Services</span><span>Lead generation</span></div><a class="project-visit" href="https://mosken-template-corporate-fsibf680m-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">View live demo <span aria-hidden="true">↗</span></a></div></article>
-        <article class="project"><a class="project-preview-link" href="https://mosken-template-portfolio-jio6i4pdz-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Alex Morgan portfolio website demo"><div class="project-art alt"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-label" style="color:#8ce6f4">ALEX MORGAN / PORTFOLIO</div><div class="mock-head">Selected work. Clear perspective.</div><p style="font-size:.65rem;max-width:210px;margin:0">A personal portfolio concept with projects and case-study details.</p><div class="mock-lines"><i style="background:#7bd8e7"></i><i></i><i></i></div></div></div></div></a><div class="project-info"><small>04 · Personal portfolio</small><h3>ALEX MORGAN</h3><p>A creative professional portfolio with project filtering, detail views, experience and contact.</p><div class="tag-list"><span>Portfolio</span><span>Project gallery</span><span>Personal brand</span></div><a class="project-visit" href="https://mosken-template-portfolio-jio6i4pdz-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">View live demo <span aria-hidden="true">↗</span></a></div></article>
-        <article class="project"><a class="project-preview-link" href="https://mosken-template-landing-page-45ably4ms.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open NOVA landing page demo"><div class="project-art"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-label">NOVA / PRODUCT</div><div class="mock-head">Make space for better work.</div><p style="font-size:.65rem;max-width:210px;margin:0">A product landing page designed to turn interest into action.</p><div class="mock-lines"><i></i><i></i><i></i></div></div></div></div></a><div class="project-info"><small>05 · Product landing page</small><h3>NOVA</h3><p>A conversion-focused product page with feature storytelling, workflow overview and interactive FAQ.</p><div class="tag-list"><span>Landing page</span><span>Product marketing</span><span>Conversion</span></div><a class="project-visit" href="https://mosken-template-landing-page-45ably4ms.vercel.app" target="_blank" rel="noopener noreferrer">View live demo <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project">
+          <a class="project-preview-link" href="https://mosken-template-restaurant-dubfrnnyp-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open SAFFRON TABLE live website preview">
+            <div class="project-art"><img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://mosken-template-restaurant-dubfrnnyp-wavyminer4-9500s-projects.vercel.app" alt="SAFFRON TABLE website screenshot preview" loading="lazy" decoding="async"><span class="preview-caption">LIVE WEBSITE PREVIEW ↗</span></div>
+          </a>
+          <div class="project-info">
+            <small>01 · Restaurant website</small>
+            <h3>SAFFRON TABLE</h3>
+            <p>An elegant restaurant website with menu discovery, venue information and reservation enquiries.</p>
+            <div class="tag-list"><span>Hospitality</span><span>Menu</span><span>Reservations</span></div>
+            <a class="project-visit" href="https://mosken-template-restaurant-dubfrnnyp-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">Explore website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-preview-link" href="https://mosken-template-ecommerce-ibfcrv89o-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open FORM & FIELD live website preview">
+            <div class="project-art"><img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://mosken-template-ecommerce-ibfcrv89o-wavyminer4-9500s-projects.vercel.app" alt="FORM & FIELD website screenshot preview" loading="lazy" decoding="async"><span class="preview-caption">LIVE WEBSITE PREVIEW ↗</span></div>
+          </a>
+          <div class="project-info">
+            <small>02 · E-commerce</small>
+            <h3>FORM & FIELD</h3>
+            <p>A premium online storefront concept with product filters, search, quick view and a demo cart.</p>
+            <div class="tag-list"><span>Online store</span><span>Product filters</span><span>Cart UI</span></div>
+            <a class="project-visit" href="https://mosken-template-ecommerce-ibfcrv89o-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">Explore website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-preview-link" href="https://mosken-template-corporate-fsibf680m-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open NORTHSTAR live website preview">
+            <div class="project-art"><img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://mosken-template-corporate-fsibf680m-wavyminer4-9500s-projects.vercel.app" alt="NORTHSTAR website screenshot preview" loading="lazy" decoding="async"><span class="preview-caption">LIVE WEBSITE PREVIEW ↗</span></div>
+          </a>
+          <div class="project-info">
+            <small>03 · Corporate website</small>
+            <h3>NORTHSTAR</h3>
+            <p>A B2B advisory website concept with services, case studies, process and enquiry pathways.</p>
+            <div class="tag-list"><span>B2B</span><span>Services</span><span>Lead generation</span></div>
+            <a class="project-visit" href="https://mosken-template-corporate-fsibf680m-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">Explore website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-preview-link" href="https://mosken-template-portfolio-jio6i4pdz-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open ALEX MORGAN live website preview">
+            <div class="project-art"><img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://mosken-template-portfolio-jio6i4pdz-wavyminer4-9500s-projects.vercel.app" alt="ALEX MORGAN website screenshot preview" loading="lazy" decoding="async"><span class="preview-caption">LIVE WEBSITE PREVIEW ↗</span></div>
+          </a>
+          <div class="project-info">
+            <small>04 · Personal portfolio</small>
+            <h3>ALEX MORGAN</h3>
+            <p>A creative professional portfolio with project filtering, detail views, experience and contact.</p>
+            <div class="tag-list"><span>Portfolio</span><span>Project gallery</span><span>Personal brand</span></div>
+            <a class="project-visit" href="https://mosken-template-portfolio-jio6i4pdz-wavyminer4-9500s-projects.vercel.app" target="_blank" rel="noopener noreferrer">Explore website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-preview-link" href="https://mosken-template-landing-page-45ably4ms.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open NOVA live website preview">
+            <div class="project-art"><img src="https://image.thum.io/get/width/1200/crop/760/noanimate/https://mosken-template-landing-page-45ably4ms.vercel.app" alt="NOVA website screenshot preview" loading="lazy" decoding="async"><span class="preview-caption">LIVE WEBSITE PREVIEW ↗</span></div>
+          </a>
+          <div class="project-info">
+            <small>05 · Product landing page</small>
+            <h3>NOVA</h3>
+            <p>A conversion-focused product page with feature storytelling, workflow overview and interactive FAQ.</p>
+            <div class="tag-list"><span>Landing page</span><span>Product marketing</span><span>Conversion</span></div>
+            <a class="project-visit" href="https://mosken-template-landing-page-45ably4ms.vercel.app" target="_blank" rel="noopener noreferrer">Explore website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </div></section>
     <section class="section"><div class="wrap"><div class="section-head"><span class="eyebrow">How we work</span><h2>Clear steps. <span class="gradient">Thoughtful delivery.</span></h2><p>A straightforward process keeps the work focused and the expectations clear.</p></div>
