@@ -86,5 +86,6 @@
     document.getElementById('year').textContent=new Date().getFullYear();
     document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const subject=encodeURIComponent('Project enquiry — Mosken Creations');const body=encodeURIComponent('Name: '+d.get('name')+'\nBusiness: '+d.get('business')+'\nEmail: '+d.get('email')+'\nService: '+d.get('service')+'\n\nProject details:\n'+d.get('message'));const email=window.MOSKEN_CONTACT_EMAIL||'';if(email){window.location.href='mailto:'+email+'?subject='+subject+'&body='+body}else{document.getElementById('formNote').textContent='Your email app could not be opened automatically. Please email wavyminer4@gmail.com or contact us on WhatsApp.';}}); 
   </script>
+  <script src="https://chatter.com.ng/connect-ai-widget.js" data-widget-id="a31f0849e8e22db89621e9b9" defer></script>
 </body>
 </html>
